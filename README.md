@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:064e3b,100:10b981&height=200&section=header&text=Mangesh%20Bhattacharya&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=SOC%20Analyst%20%7C%20IT%20Security%20Analyst%20%7C%20AI%20%26%20Cloud%20Security&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="banner" />
+<img src="assets/banner.png" width="100%" alt="Mangesh Bhattacharya - SOC Analyst, IT Security Analyst, AI and Cloud Security" />
 
 <a href="https://github.com/Mangesh-Bhattacharya"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=SIEM+Alert+Triage+%26+Incident+Response;AI+Security+%7C+LLM+Guardrails+%7C+Detection;Cloud+Security+%7C+AWS+%26+Azure;IT+Support+%7C+Active+Directory+%7C+ServiceNow" alt="Typing SVG" /></a>
 
