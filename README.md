@@ -1,45 +1,102 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:064e3b,100:10b981&height=200&section=header&text=Mangesh%20Bhattacharya&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Engineer%20%7C%20AI%20Threat%20Detection%20%7C%20Cloud%20Security&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:064e3b,100:10b981&height=200&section=header&text=Mangesh%20Bhattacharya&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=SOC%20Analyst%20%7C%20IT%20Security%20Analyst%20%7C%20AI%20%26%20Cloud%20Security&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="banner" />
 
-<a href="https://github.com/Mangesh-Bhattacharya"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=AI-Driven+Threat+Detection+%26+Response;Cloud+Security+%7C+AWS+%26+Azure+%7C+Zero+Trust;Purple+Teaming+%7C+MITRE+ATT%26CK+Emulation;SIEM+%7C+UEBA+%7C+Graph+Neural+Networks" alt="Typing SVG" /></a>
-
-# Hi, I'm Mangesh 👋
-
-### Cybersecurity Engineer · AI Threat Detection · Cloud Security (AWS & Azure) · MITS-AI Graduate Student
+<a href="https://github.com/Mangesh-Bhattacharya"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=SIEM+Alert+Triage+%26+Incident+Response;AI+Security+%7C+LLM+Guardrails+%7C+Detection;Cloud+Security+%7C+AWS+%26+Azure;IT+Support+%7C+Active+Directory+%7C+ServiceNow" alt="Typing SVG" /></a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mangesh--bhattacharya.github.io-10b981?style=for-the-badge&logo=vercel&logoColor=white)](https://mangesh-bhattacharya.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mangesh--bhattacharya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mangesh-bhattacharya)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-TheOrbiter-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/TheOrbiter)
-[![Email](https://img.shields.io/badge/Email-mangesh.bhattacharya%40ontariotechu.net-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mangesh.bhattacharya@ontariotechu.net)
+[![Medium](https://img.shields.io/badge/Medium-TheOrbiter-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@dorbiter)
 
 </div>
 
 ---
 
-## About
+## 01 · Identity
 
-I design detection and response systems that combine machine learning, automation, and cloud security — currently pursuing a Master of Information Technology Security, Artificial Intelligence at Ontario Tech University (Canada's first AI-in-Security program). My background blends hands-on SOC, DevSecOps, and threat-intelligence work with applied research in AI for cybersecurity: real-time anomaly detection, autonomous defense, and cyber resilience.
+I am a SOC analyst and IT security analyst based in Toronto, Ontario. Across three internships at Ameya Data Solutions, I monitored SIEM, IDS/IPS, and EDR telemetry, investigated and triaged alerts, hardened AWS IAM and network controls, and automated vulnerability scanning and response with Python, Bash, and Ansible.
 
-- 🔭 Currently building AI-driven threat detection and cloud security tooling
-- 🎓 MITS-AI @ Ontario Tech University — Capstone: AI-powered microgrid security monitoring for nuclear-adjacent environments
-- 🛡️ Active on TryHackMe — Pre Security, Jr. Penetration Tester, Offensive Pentesting, Red Teaming, DevSecOps, Security Engineer paths
-- 📫 Open to full-time and contract cybersecurity roles
+My graduate research at Ontario Tech University focuses on AI security: LLM guardrails, prompt-injection defence, and machine-learning-assisted alert triage. I apply that research in public, working projects with tests and cross-platform CI.
 
----
+- Location: Toronto, Ontario, Canada
+- Education: Master of Information Technology Security (AI Stream), Ontario Tech University, expected May 2027 · Honours Bachelor of Information Technology (Cybersecurity), Seneca Polytechnic · Engineering Diploma, Computer Systems Networking and Telecommunications, Humber Polytechnic
+- Also: more than seven years of volunteer IT and AV support for a 1,500-member community organization in Toronto
 
-## What I Work On
+## 02 · Live Dossier
 
-| Area | Focus |
+- Portfolio: https://mangesh-bhattacharya.github.io/
+- LinkedIn: https://www.linkedin.com/in/mangesh-bhattacharya
+- Writing: https://medium.com/@dorbiter
+- TryHackMe: https://tryhackme.com/p/TheOrbiter
+
+## 03 · Operating Procedure
+
+How I work, in the open:
+
+1. Reproduce the problem first. A bug or a detection gap gets a failing test before it gets a fix.
+2. Fail closed. Malformed data, missing context, or an injected model should never silently suppress an alert.
+3. Test on every platform I claim. Windows, Linux, and macOS CI, plus lint, secret scanning, and dependency audits.
+4. Write it down. READMEs with architecture, run steps, limitations, and honest scope. Synthetic data is labelled synthetic.
+5. Ship small and reviewable. One real improvement per pull request, no empty commits.
+
+## 04 · Field Projects
+
+| Project | What it does |
 |---|---|
-| 🧠 **AI & Threat Detection** | Machine learning for anomaly detection, UEBA, malware classification, graph neural networks |
-| ☁️ **Cloud & DevSecOps** | AWS & Azure security, Zero Trust architecture, IAM, CI/CD, Docker, Ansible |
-| 🎯 **Offensive Security** | Web/mobile penetration testing, MITRE ATT&CK emulation, CTF & bug bounty |
-| 📊 **SIEM & Observability** | OpenSearch/ELK/Kibana, log correlation, automated incident response |
+| [prism-alert-pipeline](https://github.com/Mangesh-Bhattacharya/prism-alert-pipeline) | SOC alert pipeline designed so a fully prompt-injected model still cannot silence an alert, with an adversarial test harness |
+| [servicenow-ai-security](https://github.com/Mangesh-Bhattacharya/servicenow-ai-security) | ServiceNow security incident triage prototype: ML false-positive reduction, LLM guardrails, hash-chained audit log, synthetic data |
+| [llm-prompt-injection-firewall](https://github.com/Mangesh-Bhattacharya/llm-prompt-injection-firewall) | Prompt-injection detection with Unicode normalization for homoglyph, fullwidth, zero-width, and tag-smuggling bypasses |
+| [ai-security-telemetry-pipeline](https://github.com/Mangesh-Bhattacharya/ai-security-telemetry-pipeline) | Security telemetry pipeline with secret redaction for modern token formats, including GitHub fine-grained and AWS temporary keys |
+| [soc-incident-response-pipeline](https://github.com/Mangesh-Bhattacharya/soc-incident-response-pipeline) | Incident response pipeline with fail-closed enrichment validation for threat-intelligence lookups |
+| [Ransomware-Detection-System](https://github.com/Mangesh-Bhattacharya/Ransomware-Detection-System) | Real-time file and process monitoring with automated alerting and protective response |
+| [Active-Directory-Red-Team-Lab](https://github.com/Mangesh-Bhattacharya/Active-Directory-Red-Team-Lab) | Active Directory attack-and-detection lab with MITRE ATT&CK mappings and SIEM detection rules |
+| [Purple-Team-Automation-Framework](https://github.com/Mangesh-Bhattacharya/Purple-Team-Automation-Framework) | Purple team automation for offensive simulation and defensive detection engineering |
+| [canarie-aws-cloud-threat-intelligence-project](https://github.com/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project) | AWS and ELK observability and threat-intelligence pipeline for small and medium-sized enterprises |
 
----
+## 05 · Arsenal
 
-## GitHub Statistics
+**Languages and scripting**
+Python · Bash · PowerShell · SQL · JavaScript, HTML, CSS (coursework) · Java, C, C++ (coursework)
+
+**SOC and blue team**
+Splunk · Wazuh · ELK / OpenSearch / Kibana · Fluent Bit · SIEM alert triage · phishing investigation · threat hunting · incident response · MITRE ATT&CK · YARA · EDR telemetry
+
+**IT support and identity**
+Windows, macOS, and Linux endpoints · Active Directory · Windows Server · Group Policy · ServiceNow · Jira and Confluence · ITSM ticketing · endpoint hardening · patch management · Wi-Fi and VPN troubleshooting · TCP/IP, DNS, DHCP
+
+**Cloud and DevSecOps**
+AWS (EC2, S3, VPC, IAM) · Microsoft Azure · Docker · Ansible · GitHub Actions · Trivy · Snyk · vulnerability management
+
+**Web and offensive security**
+Burp Suite · Nmap · Wireshark · web application testing · threat modeling (coursework and projects)
+
+**AI and data**
+LLM guardrails · prompt-injection defence · scikit-learn · TensorFlow · Streamlit · FastAPI · anomaly detection
+
+**Frameworks**
+NIST · CIS Benchmarks · GDPR · PHIPA / HIPAA-aware design · Agile (coursework)
+
+**Labs and training platforms**
+
+I train and practise on these platforms. Badges and links are shown only where I have a public handle to verify.
+
+![TryHackMe](https://img.shields.io/badge/TryHackMe-TheOrbiter-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
+![Hack The Box](https://img.shields.io/badge/Hack_The_Box-training-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+![PortSwigger](https://img.shields.io/badge/PortSwigger_Web_Security_Academy-training-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
+![picoCTF](https://img.shields.io/badge/picoCTF-training-000000?style=for-the-badge)
+![RingZer0](https://img.shields.io/badge/RingZer0-training-333333?style=for-the-badge)
+![OverTheWire](https://img.shields.io/badge/OverTheWire-training-555555?style=for-the-badge)
+
+TryHackMe paths: `Security Engineer` `Offensive Pentesting` `Red Teaming` `DevSecOps` `Advanced Endpoint Investigations` `Jr. Penetration Tester` `Pre Security` `Advent of Cyber 2025`
+
+<div align="center">
+
+<img src="https://tryhackme-badges.s3.amazonaws.com/TheOrbiter.png" alt="TryHackMe badge" />
+
+</div>
+
+## 06 · Telemetry
 
 <div align="center">
 
@@ -60,151 +117,29 @@ I design detection and response systems that combine machine learning, automatio
 
 <img src="https://streak-stats.demolab.com/?user=Mangesh-Bhattacharya&theme=transparent&hide_border=true&ring=10b981&fire=10b981&currStreakLabel=10b981&sideLabels=10b981" alt="GitHub streak" />
 
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mangesh-Bhattacharya&theme=github_dark" width="100%" alt="Profile details" />
 
-<table>
-<tr>
-<td align="center" width="50%">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mangesh-Bhattacharya&theme=github_dark&utcOffset=-4" width="100%" alt="Productive time" />
-
-</td>
-<td align="center" width="50%">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mangesh-Bhattacharya&theme=github_dark" width="100%" alt="Most commit language" />
-
-</td>
-</tr>
-</table>
-
 </div>
 
----
+## 07 · Current Ops
 
-## Featured Projects
+- Graduate research in AI security at Ontario Tech University
+- Building and hardening public AI, cloud, and cybersecurity projects with cross-platform CI
+- Preparing for Microsoft SC-500 and Hack The Box CPTS
+- Bug bounty and security research through Kind North Security
 
-<div align="center">
+**Certifications held:** Cisco Certificate in Ethical Hacking (Offensive Security) · Microsoft AZ-900 · CCNA · CCSK · Foundations of Space and Cybersecurity (Ontario Tech Continuous Learning)
 
-<table>
-<tr>
-<td align="center" width="50%">
+**In progress:** Microsoft SC-500 · HTB CPTS
 
-<a href="https://github.com/Mangesh-Bhattacharya/Threat-Intelligence-Automated-Research-and-Analysis-AI-Tool"><img src="https://github-stats-extended.vercel.app/api/pin?username=Mangesh-Bhattacharya&repo=Mangesh-Bhattacharya/Threat-Intelligence-Automated-Research-and-Analysis-AI-Tool&show_owner=true&theme=transparent&hide_border=true&title_color=10b981&icon_color=10b981" width="100%" /></a>
+## 08 · Channels
 
-</td>
-<td align="center" width="50%">
-
-<a href="https://github.com/Mangesh-Bhattacharya/AI-Automated-Security-Engineer"><img src="https://github-stats-extended.vercel.app/api/pin?username=Mangesh-Bhattacharya&repo=Mangesh-Bhattacharya/AI-Automated-Security-Engineer&show_owner=true&theme=transparent&hide_border=true&title_color=10b981&icon_color=10b981" width="100%" /></a>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-<a href="https://github.com/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project"><img src="https://github-stats-extended.vercel.app/api/pin?username=Mangesh-Bhattacharya&repo=Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project&show_owner=true&theme=transparent&hide_border=true&title_color=10b981&icon_color=10b981" width="100%" /></a>
-
-</td>
-<td align="center" width="50%">
-
-<a href="https://github.com/Mangesh-Bhattacharya/Ransomware-Detection-System"><img src="https://github-stats-extended.vercel.app/api/pin?username=Mangesh-Bhattacharya&repo=Mangesh-Bhattacharya/Ransomware-Detection-System&show_owner=true&theme=transparent&hide_border=true&title_color=10b981&icon_color=10b981" width="100%" /></a>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-<a href="https://github.com/Mangesh-Bhattacharya/Purple-Team-Automation-Framework"><img src="https://github-stats-extended.vercel.app/api/pin?username=Mangesh-Bhattacharya&repo=Mangesh-Bhattacharya/Purple-Team-Automation-Framework&show_owner=true&theme=transparent&hide_border=true&title_color=10b981&icon_color=10b981" width="100%" /></a>
-
-</td>
-<td align="center" width="50%">
-
-<a href="https://github.com/Mangesh-Bhattacharya/threat-intelligence-data-analysis"><img src="https://github-stats-extended.vercel.app/api/pin?username=Mangesh-Bhattacharya&repo=Mangesh-Bhattacharya/threat-intelligence-data-analysis&show_owner=true&theme=transparent&hide_border=true&title_color=10b981&icon_color=10b981" width="100%" /></a>
-
-</td>
-</tr>
-</table>
-
-</div>
-
-**Project Summaries**
-
-- 🔎 **[Threat-Intelligence-Automated-Research-and-Analysis-AI-Tool](https://github.com/Mangesh-Bhattacharya/Threat-Intelligence-Automated-Research-and-Analysis-AI-Tool)** - AI-assisted threat-intel research tool enriching IOCs via VirusTotal & ThreatFox
-- 🛡️ **[AI-Automated-Security-Engineer](https://github.com/Mangesh-Bhattacharya/AI-Automated-Security-Engineer)** - Vulnerability scanning, threat detection, and automated remediation reporting with ML/NLP
-- ☁️ **[canarie-aws-cloud-threat-intelligence-project](https://github.com/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project)** - AWS + ELK Stack observability and threat-intelligence pipeline for SMEs
-- 🔒 **[Ransomware-Detection-System](https://github.com/Mangesh-Bhattacharya/Ransomware-Detection-System)** - Real-time file/process monitoring with automated alerting and protective response
-- ⚔️ **[Purple Team Automation Framework (PTAF)](https://github.com/Mangesh-Bhattacharya/Purple-Team-Automation-Framework)** - AI-driven Purple Team automation framework for offensive simulation and defensive detection engineering
-- 📡 **[threat-intelligence-data-analysis](https://github.com/Mangesh-Bhattacharya/threat-intelligence-data-analysis)** - Threat intelligence platform with AI anomaly detection and a real-time Streamlit dashboard
-- 🔴⚔️ **[Active Directory Red Team Lab](https://github.com/Mangesh-Bhattacharya/Active-Directory-Red-Team-Lab)** - An end-to-end Active Directory attack-and-detection lab with a real-time cross-platform GUI, MITRE ATT&CK mappings, and production-ready SIEM detection rules.
-
----
-
-## Tech Stack
+- Portfolio: https://mangesh-bhattacharya.github.io/
+- LinkedIn: https://www.linkedin.com/in/mangesh-bhattacharya
+- Medium: https://medium.com/@dorbiter
+- TryHackMe: https://tryhackme.com/p/TheOrbiter
 
 <div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-**Cloud & DevSecOps**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-**AI & Data**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-**Offensive Security**
-
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-D62E2E?style=for-the-badge&logo=target&logoColor=white)
-
-**SIEM, Frameworks & Compliance**
-
-![Elastic](https://img.shields.io/badge/OpenSearch/ELK-005EB8?style=for-the-badge&logo=elasticsearch&logoColor=white)
-![NIST](https://img.shields.io/badge/NIST-002F6C?style=for-the-badge)
-![GDPR](https://img.shields.io/badge/GDPR-003399?style=for-the-badge)
-
-</div>
-
----
-
-## Certifications
-
-Cisco Certificate in Ethical Hacking (Offensive Security) · Microsoft AZ-900 · CCNA · CCSK · SC-500 and HTB CPTS in progress
-
-Plus TryHackMe paths: `Security Engineer` `Offensive Pentesting` `Red Teaming` `DevSecOps` `Advanced Endpoint Investigations` `Jr. Penetration Tester` `Pre Security` `Advent of Cyber 2025`
-
----
-
-<div align="center">
-
-<img src="https://tryhackme-badges.s3.amazonaws.com/TheOrbiter.png" alt="TryHackMe badge" />
-
-</div>
-
-<div align="center">
-<sub>Open to full-time and contract cybersecurity roles — <a href="mailto:mangesh.bhattacharya@ontariotechu.net">reach out</a>.</sub>
-
-<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Mangesh-Bhattacharya&style=for-the-badge&color=10b981&label=PROFILE+VIEWS" alt="Profile views" />
 
