@@ -2,12 +2,12 @@
 
 <img src="assets/banner.png" width="100%" alt="Mangesh Bhattacharya - SOC Analyst, IT Security Analyst, AI and Cloud Security" />
 
-<a href="https://github.com/Mangesh-Bhattacharya"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=SIEM+Alert+Triage+%26+Incident+Response;AI+Security+%7C+LLM+Guardrails+%7C+Detection;Cloud+Security+%7C+AWS+%26+Azure;IT+Support+%7C+Active+Directory+%7C+ServiceNow" alt="Typing SVG" /></a>
+<a href="https://github.com/Mangesh-Bhattacharya"><img src="assets/badges/typing-line.svg" alt="Typing SVG" /></a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mangesh--bhattacharya.github.io-10b981?style=for-the-badge&logo=vercel&logoColor=white)](https://mangesh-bhattacharya.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mangesh--bhattacharya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mangesh-bhattacharya)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-TheOrbiter-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/TheOrbiter)
-[![Medium](https://img.shields.io/badge/Medium-TheOrbiter-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@dorbiter)
+[![Portfolio](assets/badges/portfolio-mangesh-bhattacharya-github-io-10b981.svg)](https://mangesh-bhattacharya.github.io/)
+[![LinkedIn](assets/badges/linkedin-mangesh-bhattacharya-0077b5.svg)](https://www.linkedin.com/in/mangesh-bhattacharya)
+[![TryHackMe](assets/badges/tryhackme-theorbiter-212c42.svg)](https://tryhackme.com/p/TheOrbiter)
+[![Medium](assets/badges/medium-theorbiter-000000.svg)](https://medium.com/@dorbiter)
 
 </div>
 
@@ -81,12 +81,12 @@ NIST · CIS Benchmarks · GDPR · PHIPA / HIPAA-aware design · Agile (coursewor
 
 I train and practise on these platforms. Badges and links are shown only where I have a public handle to verify.
 
-![TryHackMe](https://img.shields.io/badge/TryHackMe-TheOrbiter-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
-![Hack The Box](https://img.shields.io/badge/Hack_The_Box-training-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
-![PortSwigger](https://img.shields.io/badge/PortSwigger_Web_Security_Academy-training-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
-![picoCTF](https://img.shields.io/badge/picoCTF-training-000000?style=for-the-badge)
-![RingZer0](https://img.shields.io/badge/RingZer0-training-333333?style=for-the-badge)
-![OverTheWire](https://img.shields.io/badge/OverTheWire-training-555555?style=for-the-badge)
+![TryHackMe](assets/badges/tryhackme-theorbiter-212c42.svg)
+![Hack The Box](assets/badges/hack-the-box-training-9fef00.svg)
+![PortSwigger](assets/badges/portswigger-web-security-academy-training-ff6633.svg)
+![picoCTF](assets/badges/picoctf-training-000000.svg)
+![RingZer0](assets/badges/ringzer0-training-333333.svg)
+![OverTheWire](assets/badges/overthewire-training-555555.svg)
 
 TryHackMe paths: `Security Engineer` `Offensive Pentesting` `Red Teaming` `DevSecOps` `Advanced Endpoint Investigations` `Jr. Penetration Tester` `Pre Security` `Advent of Cyber 2025`
 
