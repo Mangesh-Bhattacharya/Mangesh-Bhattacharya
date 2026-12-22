@@ -21,7 +21,8 @@ My graduate research at Ontario Tech University focuses on AI security: LLM guar
 
 - Location: Toronto, Ontario, Canada
 - Education: Master of Information Technology Security (AI Stream), Ontario Tech University, expected May 2027 · Honours Bachelor of Information Technology (Cybersecurity), Seneca Polytechnic · Engineering Diploma, Computer Systems Networking and Telecommunications, Humber Polytechnic
-- Also: more than seven years of volunteer IT and AV support for a 1,500-member community organization in Toronto
+- Also: IT Security Volunteer at the Vedanta Society of Toronto since 2018 (network, A/V, website maintenance, and IT support)
+- Also: I solve Hack The Box machines on my YouTube channel and write up what I learn on Medium
 
 ## 02 · Live Dossier
 
@@ -79,7 +80,16 @@ NIST · CIS Benchmarks · GDPR · PHIPA / HIPAA-aware design · Agile (coursewor
 
 **Labs and training platforms**
 
-I train and practise on these platforms. Badges and links are shown only where I have a public handle to verify.
+I train and practise on these platforms, the same way I work: reproduce, understand, write it down. Links are shown only where I have a public handle to verify.
+
+| Platform | What I practise there | Status |
+|---|---|---|
+| [TryHackMe](https://tryhackme.com/p/TheOrbiter) | SOC, detection, and offensive paths | Training, public profile linked |
+| Hack The Box | Machine exploitation and write-ups | Training |
+| PortSwigger Web Security Academy | Web application vulnerabilities with Burp Suite | Training |
+| picoCTF | CTF challenges across web, crypto, and forensics | Training |
+| RingZer0 | CTF challenges | Training |
+| OverTheWire | Linux and command-line wargames | Training |
 
 ![TryHackMe](assets/badges/tryhackme-theorbiter-212c42.svg)
 ![Hack The Box](assets/badges/hack-the-box-training-9fef00.svg)
@@ -123,12 +133,18 @@ TryHackMe paths: `Security Engineer` `Offensive Pentesting` `Red Teaming` `DevSe
 
 ## 07 · Current Ops
 
-- Graduate research in AI security at Ontario Tech University
-- Building and hardening public AI, cloud, and cybersecurity projects with cross-platform CI
-- Preparing for Microsoft SC-500 and Hack The Box CPTS
-- Bug bounty and security research through Kind North Security
+```text
+[ONGOING]  Graduate research    :: AI security, Ontario Tech University
+[ONGOING]  Public projects      :: AI, cloud, and SOC pipelines with cross-platform CI
+[ONGOING]  Labs                 :: TryHackMe, Hack The Box, PortSwigger, picoCTF, RingZer0, OverTheWire
+[STUDYING] Microsoft SC-500     :: cloud security certification
+[STUDYING] Hack The Box CPTS    :: penetration testing certification
+[ONGOING]  Kind North Security  :: bug bounty and security research
+```
 
-**Certifications held:** Cisco Certificate in Ethical Hacking (Offensive Security) · Microsoft AZ-900 · CCNA · CCSK · Foundations of Space and Cybersecurity (Ontario Tech Continuous Learning)
+**Open to collaborate on:** SOC detection engineering, LLM guardrails, cloud security automation, and defensive open-source tooling.
+
+**Certifications held:** Cisco Certificate in Ethical Hacking (Offensive Security) · Microsoft AZ-900 · CCNA · CCSK · PCEP Certified Entry-Level Python Programmer (2021) · Foundations of Space and Cybersecurity (Ontario Tech Continuous Learning)
 
 **In progress:** Microsoft SC-500 · HTB CPTS
 
