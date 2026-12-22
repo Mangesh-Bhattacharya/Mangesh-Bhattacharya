@@ -143,6 +143,5 @@ TryHackMe paths: `Security Engineer` `Offensive Pentesting` `Red Teaming` `DevSe
 
 <img src="https://komarev.com/ghpvc/?username=Mangesh-Bhattacharya&style=for-the-badge&color=10b981&label=PROFILE+VIEWS" alt="Profile views" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:064e3b,100:0d1117&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
