@@ -189,7 +189,7 @@ I design detection and response systems that combine machine learning, automatio
 
 ## Certifications
 
-`(ISC)² Candidate` · `Certified Ethical Hacker (CEH)` · `Microsoft Certified: Azure Fundamentals` · `CCNA` · `CCSK` · `IBM AI Engineering Professional Certificate` · `PCEP-30-01` · `Google IT Automation with Python`
+Cisco Certificate in Ethical Hacking (Offensive Security) · Microsoft AZ-900 · CCNA · CCSK · SC-500 and HTB CPTS in progress
 
 Plus TryHackMe paths: `Security Engineer` `Offensive Pentesting` `Red Teaming` `DevSecOps` `Advanced Endpoint Investigations` `Jr. Penetration Tester` `Pre Security` `Advent of Cyber 2025`
 
