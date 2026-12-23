@@ -86,16 +86,12 @@ I train and practise on these platforms, the same way I work: reproduce, underst
 |---|---|---|
 | [TryHackMe](https://tryhackme.com/p/TheOrbiter) | SOC, detection, and offensive paths | Training, public profile linked |
 | Hack The Box | Machine exploitation and write-ups | Training |
-| PortSwigger Web Security Academy | Web application vulnerabilities with Burp Suite | Training |
-| picoCTF | CTF challenges across web, crypto, and forensics | Training |
-| RingZer0 | CTF challenges | Training |
-| OverTheWire | Linux and command-line wargames | Training |
+| [picoCTF](https://play.picoctf.org/users/p4cketst0rm) | CTF challenges across web, crypto, and forensics, as `p4cketst0rm` | Training, public profile linked |
+| OverTheWire | Linux wargames: [Bandit](https://overthewire.org/wargames/bandit/), [Leviathan](https://overthewire.org/wargames/leviathan/), [Behemoth](https://overthewire.org/wargames/behemoth/), [Semtex](https://overthewire.org/wargames/semtex/), [Krypton](https://overthewire.org/wargames/krypton/) | Training |
 
 ![TryHackMe](assets/badges/tryhackme-theorbiter-212c42.svg)
 ![Hack The Box](assets/badges/hack-the-box-training-9fef00.svg)
-![PortSwigger](assets/badges/portswigger-web-security-academy-training-ff6633.svg)
 ![picoCTF](assets/badges/picoctf-training-000000.svg)
-![RingZer0](assets/badges/ringzer0-training-333333.svg)
 ![OverTheWire](assets/badges/overthewire-training-555555.svg)
 
 TryHackMe paths: `Security Engineer` `Offensive Pentesting` `Red Teaming` `DevSecOps` `Advanced Endpoint Investigations` `Jr. Penetration Tester` `Pre Security` `Advent of Cyber 2025`
@@ -136,7 +132,7 @@ TryHackMe paths: `Security Engineer` `Offensive Pentesting` `Red Teaming` `DevSe
 ```text
 [ONGOING]  Graduate research    :: AI security, Ontario Tech University
 [ONGOING]  Public projects      :: AI, cloud, and SOC pipelines with cross-platform CI
-[ONGOING]  Labs                 :: TryHackMe, Hack The Box, PortSwigger, picoCTF, RingZer0, OverTheWire
+[ONGOING]  Labs                 :: TryHackMe, Hack The Box, picoCTF, OverTheWire
 [STUDYING] Microsoft SC-500     :: cloud security certification
 [STUDYING] Hack The Box CPTS    :: penetration testing certification
 [ONGOING]  Kind North Security  :: bug bounty and security research
