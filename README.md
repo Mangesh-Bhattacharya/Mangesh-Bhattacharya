@@ -7,7 +7,7 @@
 [![Portfolio](assets/badges/portfolio-mangesh-bhattacharya-github-io-10b981.svg)](https://mangesh-bhattacharya.github.io/)
 [![LinkedIn](assets/badges/linkedin-mangesh-bhattacharya-0077b5.svg)](https://www.linkedin.com/in/mangesh-bhattacharya)
 [![TryHackMe](assets/badges/tryhackme-theorbiter-212c42.svg)](https://tryhackme.com/p/TheOrbiter)
-[![Medium](assets/badges/medium-theorbiter-000000.svg)](https://medium.com/@dorbiter)
+[![Medium](assets/badges/medium-theorbiter-000000.svg)](https://medium.com/@bhattacharya)
 
 </div>
 
@@ -28,7 +28,7 @@ My graduate research at Ontario Tech University focuses on AI security: LLM guar
 
 - Portfolio: https://mangesh-bhattacharya.github.io/
 - LinkedIn: https://www.linkedin.com/in/mangesh-bhattacharya
-- Writing: https://medium.com/@dorbiter
+- Writing: https://medium.com/@bhattacharya
 - TryHackMe: https://tryhackme.com/p/TheOrbiter
 
 ## 03 · Operating Procedure
@@ -148,7 +148,7 @@ TryHackMe paths: `Security Engineer` `Offensive Pentesting` `Red Teaming` `DevSe
 
 - Portfolio: https://mangesh-bhattacharya.github.io/
 - LinkedIn: https://www.linkedin.com/in/mangesh-bhattacharya
-- Medium: https://medium.com/@dorbiter
+- Medium: https://medium.com/@bhattacharya
 - TryHackMe: https://tryhackme.com/p/TheOrbiter
 
 <div align="center">
